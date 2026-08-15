@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Rolando — Asador Argentino en Palma de Mallorca</title>
+  <meta name="description" content="Casa Rolando: asador argentino-mediterráneo en Palma de Mallorca. Carnes a la brasa, tapas de autor y una atmósfera cálida.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#inicio" class="logo">casa<span>ROLANDO</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#carta">Carta</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li class="nav-lang"><a href="#">ES</a> · <a href="#">EN</a> · <a href="#">DE</a></li>
+        <li><a class="btn btn-reserve" href="https://widget.thefork.com/23658493-402d-49da-988c-1d91ecd22290" target="_blank" rel="noopener">Reservar Mesa</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="inicio">
+    <div class="hero-bg" style="background-image:url('assets/img/DSC01682.jpg')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Asador argentino · Mediterráneo · Palma de Mallorca</p>
+      <h1>Donde el Río de la Plata<br>se encuentra con el Mediterráneo</h1>
+      <p class="hero-sub">Carnes a la brasa de los mejores productores argentinos y españoles, tapas de autor y una atmósfera cálida en el corazón de Palma.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#carta">Ver la Carta</a>
+        <a class="btn btn-ghost" href="https://widget.thefork.com/23658493-402d-49da-988c-1d91ecd22290" target="_blank" rel="noopener">Reservar Mesa</a>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#nosotros" aria-label="Bajar">&#8595;</a>
+  </header>
+
+  <main>
+    <section class="nosotros section" id="nosotros">
+      <div class="container narrow">
+        <p class="eyebrow">Nosotros</p>
+        <h2 class="reveal">Una fusión entre dos mundos</h2>
+        <p class="lede reveal">En Casa Rolando fusionamos la tradición argentina de la parrilla con el toque fresco y saludable de la cocina mediterránea. Una experiencia gastronómica única en un ambiente acogedor y moderno.</p>
+        <div class="cta-row reveal">
+          <a class="btn btn-primary" href="#carta">Ver la Carta</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="galeria section" id="galeria">
+      <div class="container">
+        <p class="eyebrow">Galería</p>
+        <h2 class="reveal">El fuego, el producto y la mesa</h2>
+        <div class="gallery-grid reveal">
+          <figure class="g-item"><img src="assets/img/DSC_1116.jpg" alt="Plato de Casa Rolando" loading="lazy"></figure>
+          <figure class="g-item"><img src="assets/img/image.jpg" alt="Casa Rolando" loading="lazy"></figure>
+          <figure class="g-item"><img src="assets/img/DSC_0536.jpg" alt="Cocina y brasa" loading="lazy"></figure>
+          <figure class="g-item"><img src="assets/img/DSC_1210.jpg" alt="Ambiente del restaurante" loading="lazy"></figure>
+          <figure class="g-item"><img src="assets/img/DSC01708.jpg" alt="Detalle de la carta" loading="lazy"></figure>
+          <figure class="g-item"><img src="assets/img/DSC00759.jpg" alt="Sala del restaurante" loading="lazy"></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="split section" id="historia">
+      <div class="split-media reveal"><img src="assets/img/DSC00759.jpg" alt="Nuestra historia" loading="lazy"></div>
+      <div class="split-text">
+        <p class="eyebrow">Nuestra historia</p>
+        <h2 class="reveal">Un vínculo que perdura</h2>
+        <p class="reveal">Nuestra historia es el reflejo de una pasión por la cocina transmitida de generación en generación. Lo que comenzó como un sueño familiar se ha convertido en un punto de encuentro para los amantes de la buena mesa. Cada plato es un homenaje a nuestras raíces y un compromiso con la calidad.</p>
+      </div>
+    </section>
+
+    <section class="split section split-reverse" id="parrilla">
+      <div class="split-media reveal"><img src="assets/img/DSC_1210.jpg" alt="Parrilla y tradición" loading="lazy"></div>
+      <div class="split-text">
+        <p class="eyebrow">La parrilla</p>
+        <h2 class="reveal">Brasa, tradición e innovación</h2>
+        <p class="reveal">Somos expertos en las mejores <strong>carnes a la brasa</strong>, seleccionadas entre los mejores productores argentinos y españoles. Un aroma y un sabor que no olvidarás. Además, nuestra carta ofrece una <strong>selección de tapas</strong> que combina sabores tradicionales con técnicas innovadoras.</p>
+      </div>
+    </section>
+
+    <section class="video-section section" id="video">
+      <div class="container narrow">
+        <p class="eyebrow">Vídeo</p>
+        <h2 class="reveal">Conoce Casa Rolando</h2>
+        <div class="video-frame reveal">
+          <video controls preload="metadata" poster="assets/img/poster.jpg">
+            <source src="assets/video/video.mp4" type="video/mp4">
+            Tu navegador no soporta video HTML5.
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="carta section" id="carta">
+      <div class="container narrow">
+        <p class="eyebrow">Carta</p>
+        <h2 class="reveal">Nuestra Carta</h2>
+        <p class="reveal">Descubre toda nuestra propuesta. Puedes verla aquí mismo o descargarla en PDF.</p>
+        <div class="pdf-frame reveal">
+          <iframe src="https://drive.google.com/file/d/1KrWRRpPy1xRIGziHDwbtnRdravOiMy4a/preview" title="Carta Casa Rolando" loading="lazy" allow="autoplay"></iframe>
+        </div>
+        <div class="carta-actions reveal">
+          <a class="btn btn-primary" href="https://drive.google.com/file/d/1KrWRRpPy1xRIGziHDwbtnRdravOiMy4a/view?usp=drivesdk" target="_blank" rel="noopener">Descargar la Carta (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacto section" id="contacto">
+      <div class="container">
+        <p class="eyebrow">Contacto</p>
+        <h2 class="reveal">Reserva tu mesa</h2>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="c-block">
+              <h3>Reservas y teléfono</h3>
+              <p><a href="tel:+34627552444">+34 627 55 24 44</a></p>
+              <p><a href="tel:+34871172764">+34 871 17 27 64</a></p>
+              <p><a href="mailto:cbarrera@casarolando.es">cbarrera@casarolando.es</a></p>
+            </div>
+            <div class="c-block">
+              <h3>Horario</h3>
+              <p>Martes a Sábado<br>de 12:00 a 23:00 h</p>
+            </div>
+            <div class="c-block">
+              <h3>Dirección</h3>
+              <p><a href="https://maps.app.goo.gl/ryZYRZ2PogwNavpS7" target="_blank" rel="noopener">Carrer L'Estanc, 4, 07012<br>Palma de Mallorca</a></p>
+            </div>
+            <a class="btn btn-primary" href="https://widget.thefork.com/23658493-402d-49da-988c-1d91ecd22290" target="_blank" rel="noopener">Reservar Mesa</a>
+          </div>
+          <div class="contact-map reveal">
+            <iframe title="Mapa de Casa Rolando" src="https://maps.google.com/maps?q=Carrer%20de%20l%27Estanc%2C%204%2C%20Centre%2C%2007012%20Palma%2C%20Illes%20Balears&amp;t=m&amp;z=15&amp;output=embed&amp;iwloc=near" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="f-brand">
+          <p class="logo">casa<span>ROLANDO</span></p>
+          <p>Parrilla argentina y mediterránea en un ambiente moderno y acogedor.</p>
+          <div class="f-social">
+            <a href="https://www.facebook.com/profile.php?id=61570719541554" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+            <a href="https://www.instagram.com/casarolandorestaurante/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+          </div>
+        </div>
+        <div class="f-col">
+          <h4>Enlaces</h4>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#galeria">Galería</a>
+          <a href="#carta">Carta</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+        <div class="f-col">
+          <h4>Contacto</h4>
+          <a href="tel:+34627552444">+34 627 55 24 44</a>
+          <a href="mailto:cbarrera@casarolando.es">cbarrera@casarolando.es</a>
+          <span>Carrer L'Estanc, 4, Palma</span>
+        </div>
+        <div class="f-col">
+          <h4>Horario</h4>
+          <span>Mar a Sáb · 12:00–23:00</span>
+        </div>
+      </div>
+      <div class="f-legal">
+        <span>© 2026 Casa Rolando</span>
+        <span>Aviso Legal · Política de Cookies · Política de Privacidad</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
